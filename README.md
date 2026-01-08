@@ -1,2 +1,2 @@
 # aws-CldFormatiom
-Templates for aws resource creation
+This repository contains sample CloudFormation templates that you can use to  get started.
